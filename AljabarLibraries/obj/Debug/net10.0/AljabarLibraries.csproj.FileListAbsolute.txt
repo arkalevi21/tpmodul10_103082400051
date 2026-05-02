@@ -1,0 +1,11 @@
+/Users/arkalevi/RiderProjects/tpmodul10_103082400051/AljabarLibraries/bin/Debug/net10.0/AljabarLibraries.deps.json
+/Users/arkalevi/RiderProjects/tpmodul10_103082400051/AljabarLibraries/bin/Debug/net10.0/AljabarLibraries.dll
+/Users/arkalevi/RiderProjects/tpmodul10_103082400051/AljabarLibraries/bin/Debug/net10.0/AljabarLibraries.pdb
+/Users/arkalevi/RiderProjects/tpmodul10_103082400051/AljabarLibraries/obj/Debug/net10.0/AljabarLibraries.GeneratedMSBuildEditorConfig.editorconfig
+/Users/arkalevi/RiderProjects/tpmodul10_103082400051/AljabarLibraries/obj/Debug/net10.0/AljabarLibraries.AssemblyInfoInputs.cache
+/Users/arkalevi/RiderProjects/tpmodul10_103082400051/AljabarLibraries/obj/Debug/net10.0/AljabarLibraries.AssemblyInfo.cs
+/Users/arkalevi/RiderProjects/tpmodul10_103082400051/AljabarLibraries/obj/Debug/net10.0/AljabarLibraries.csproj.CoreCompileInputs.cache
+/Users/arkalevi/RiderProjects/tpmodul10_103082400051/AljabarLibraries/obj/Debug/net10.0/AljabarLibraries.dll
+/Users/arkalevi/RiderProjects/tpmodul10_103082400051/AljabarLibraries/obj/Debug/net10.0/refint/AljabarLibraries.dll
+/Users/arkalevi/RiderProjects/tpmodul10_103082400051/AljabarLibraries/obj/Debug/net10.0/AljabarLibraries.pdb
+/Users/arkalevi/RiderProjects/tpmodul10_103082400051/AljabarLibraries/obj/Debug/net10.0/ref/AljabarLibraries.dll

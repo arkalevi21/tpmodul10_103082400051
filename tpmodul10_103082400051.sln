@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AljabarLibraries", "AljabarLibraries\AljabarLibraries.csproj", "{CAD2785B-E773-4A52-9ED1-2B8A594CCE8F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MainApp", "MainApp\MainApp.csproj", "{A6410BF3-6EC8-44C1-BD5B-5935E3C403C3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CAD2785B-E773-4A52-9ED1-2B8A594CCE8F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CAD2785B-E773-4A52-9ED1-2B8A594CCE8F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CAD2785B-E773-4A52-9ED1-2B8A594CCE8F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CAD2785B-E773-4A52-9ED1-2B8A594CCE8F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6410BF3-6EC8-44C1-BD5B-5935E3C403C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6410BF3-6EC8-44C1-BD5B-5935E3C403C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6410BF3-6EC8-44C1-BD5B-5935E3C403C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6410BF3-6EC8-44C1-BD5B-5935E3C403C3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
